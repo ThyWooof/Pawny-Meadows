@@ -21,7 +21,7 @@ Built in **Godot 4 / GDScript** as a working prototype and portfolio project.
 Currently included:
 
 - Pawn movement and animation
-- Warrior and Archer companions
+- Knight and Archer companions
 - Formation-following behaviour
 - Enemy prototype behaviour
 - Testing island environment
