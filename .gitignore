@@ -1,0 +1,11 @@
+# Godot
+game/.godot/
+game/android/
+
+# Third-party licensed assets — local only, do not redistribute
+/game/assets/*
+!/game/assets/README.md
+
+# Builds / exports — downloads live on itch.io or GitHub Releases
+/builds/
+*.zip
