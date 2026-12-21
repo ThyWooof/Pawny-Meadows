@@ -45,9 +45,9 @@ Combat depth, resource gathering, multi-room expeditions, town progression, army
 
 ## Status
 
-🧪 **Working prototype / design-phase dream project**
+🧪 **Working prototype — parked for now**
 
-Pawny Meadows is being developed incrementally and protected from deadline pressure so the companion-army idea can be explored properly.
+Pawny Meadows is a prototype, not a game in active development. It sits in the same place as The Little Flame: prototyped to a working extent, design documented, and set aside while Sprout & Feast takes priority. It is protected from deadline pressure, and the companion-army idea will get its proper turn when the time is right.
 
 ## Licence
 
